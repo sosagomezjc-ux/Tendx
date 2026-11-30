@@ -10,12 +10,12 @@
     "errors": [],
     "origin": "SYNTHETIC_GENERATED",
     "passed": true,
-    "timestamp_utc": "2026-11-29T21:22:43.249039+00:00"
+    "timestamp_utc": "2026-11-30T09:59:11.495802+00:00"
   },
   "kind": "SIMULATION_SYNTHETIC_NOT_BROKER",
-  "ledger_sha256": "a64104ed40f5960b3d25f2cefd859467ecbf1409d583d899374232eab5b803f2",
+  "ledger_sha256": "8c67cd45fe6afe610d858157f9c25c11fcb2513eab9bb809b5fb62b374ba618b",
   "policy_sha256": "f20af52a163732b6f398f831334e5cfe20083809e6717d2c3bfaef68c2002a12",
-  "processed_bars": 216,
+  "processed_bars": 217,
   "research": {
     "holdout_note": "El test usa datos sintéticos no independientes económicamente de sus regímenes. No extrapolar.",
     "proposed": {
@@ -28,9 +28,9 @@
       {
         "fast": 7,
         "holdout": {
-          "dd_pct": 3.28,
-          "net": -300.13,
-          "trades": 15
+          "dd_pct": 3.76,
+          "net": -347.85,
+          "trades": 16
         },
         "slow": 24,
         "train": {
@@ -41,9 +41,9 @@
       {
         "fast": 5,
         "holdout": {
-          "dd_pct": 3.31,
-          "net": -252.4,
-          "trades": 14
+          "dd_pct": 3.78,
+          "net": -300.36,
+          "trades": 15
         },
         "slow": 22,
         "train": {
@@ -54,41 +54,41 @@
       {
         "fast": 10,
         "holdout": {
-          "dd_pct": 1.64,
-          "net": -55.88,
-          "trades": 12
+          "dd_pct": 2.03,
+          "net": -126.72,
+          "trades": 14
         },
         "slow": 32,
         "train": {
-          "net": -471.14,
-          "trades": 15
+          "net": -517.69,
+          "trades": 16
         }
       },
       {
         "fast": 8,
         "holdout": {
-          "dd_pct": 2.35,
-          "net": -205.16,
-          "trades": 13
+          "dd_pct": 3.28,
+          "net": -301.21,
+          "trades": 15
         },
         "slow": 28,
         "train": {
-          "net": -454.13,
-          "trades": 16
+          "net": -500.77,
+          "trades": 17
         }
       }
     ]
   },
   "results": {
-    "balance": 9301.11,
-    "equity_mark": 9286.11,
-    "losses": 22,
-    "max_closed_balance_drawdown_pct": 6.99,
-    "net_realized": -698.89,
-    "open_position": true,
-    "profit_factor": 0.31,
-    "trades": 28,
-    "win_rate_pct": 21.43,
+    "balance": 9255.35,
+    "equity_mark": 9255.35,
+    "losses": 23,
+    "max_closed_balance_drawdown_pct": 7.45,
+    "net_realized": -744.65,
+    "open_position": false,
+    "profit_factor": 0.296,
+    "trades": 29,
+    "win_rate_pct": 20.69,
     "wins": 6
   }
 }

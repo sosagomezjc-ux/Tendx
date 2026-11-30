@@ -10,9 +10,9 @@
     {
       "fast": 7,
       "holdout": {
-        "dd_pct": 3.28,
-        "net": -300.13,
-        "trades": 15
+        "dd_pct": 3.76,
+        "net": -347.85,
+        "trades": 16
       },
       "slow": 24,
       "train": {
@@ -23,9 +23,9 @@
     {
       "fast": 5,
       "holdout": {
-        "dd_pct": 3.31,
-        "net": -252.4,
-        "trades": 14
+        "dd_pct": 3.78,
+        "net": -300.36,
+        "trades": 15
       },
       "slow": 22,
       "train": {
@@ -36,27 +36,27 @@
     {
       "fast": 10,
       "holdout": {
-        "dd_pct": 1.64,
-        "net": -55.88,
-        "trades": 12
+        "dd_pct": 2.03,
+        "net": -126.72,
+        "trades": 14
       },
       "slow": 32,
       "train": {
-        "net": -471.14,
-        "trades": 15
+        "net": -517.69,
+        "trades": 16
       }
     },
     {
       "fast": 8,
       "holdout": {
-        "dd_pct": 2.35,
-        "net": -205.16,
-        "trades": 13
+        "dd_pct": 3.28,
+        "net": -301.21,
+        "trades": 15
       },
       "slow": 28,
       "train": {
-        "net": -454.13,
-        "trades": 16
+        "net": -500.77,
+        "trades": 17
       }
     }
   ]

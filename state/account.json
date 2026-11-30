@@ -1,6 +1,6 @@
 {
-  "balance": 9301.11457331,
-  "bars_processed": 216,
+  "balance": 9255.35202919,
+  "bars_processed": 217,
   "config": {
     "commission_bps": 1.0,
     "daily_loss_limit": 0.03,
@@ -15,8 +15,8 @@
     "spread_bps": 3.0,
     "total_loss_limit": 0.08
   },
-  "daily_anchor": 9392.0568038435,
-  "daily_index": 35,
+  "daily_anchor": 9286.105454513348,
+  "daily_index": 36,
   "equity_currency": "USD_SIM",
   "events": [
     {
@@ -360,23 +360,18 @@
       "planned_risk_cash": 46.50557,
       "side": "SELL",
       "type": "OPEN"
+    },
+    {
+      "bar": 216,
+      "pnl": -45.76254412,
+      "reason": "STOP",
+      "type": "CLOSE"
     }
   ],
   "initial_balance": 10000.0,
-  "open_position": {
-    "entry_bar": 215,
-    "entry_fee": 0.21231567,
-    "entry_fill": 2188.077685,
-    "entry_time": "2026-02-09T20:00:00+00:00",
-    "initial_equity": 9301.114573,
-    "planned_risk_cash": 46.505573,
-    "side": "SELL",
-    "stop": 2234.015343,
-    "take_profit": 2109.983666,
-    "units": 0.97032969
-  },
+  "open_position": null,
   "origin": "SYNTHETIC_GENERATED",
-  "run_count": 190,
+  "run_count": 191,
   "schema": "edgeguard.paper.v1",
   "snapshots": [
     {
@@ -1708,6 +1703,13 @@
       "index": 215,
       "price": 2202.33581,
       "time": "2026-02-09T20:00:00+00:00"
+    },
+    {
+      "balance": 9255.352,
+      "equity": 9255.352,
+      "index": 216,
+      "price": 2224.91254,
+      "time": "2026-02-10T00:00:00+00:00"
     }
   ],
   "symbol": "XAUUSD-SIM",
@@ -2243,7 +2245,26 @@
       "stop": 2237.361138,
       "take_profit": 2119.953652,
       "units": 1.0276394
+    },
+    {
+      "balance_after": 9255.35202919,
+      "entry_bar": 215,
+      "entry_fee": 0.21231567,
+      "entry_fill": 2188.077685,
+      "entry_time": "2026-02-09T20:00:00+00:00",
+      "exit_bar": 216,
+      "exit_fee": 0.21684901,
+      "exit_fill": 2234.797248,
+      "exit_reason": "STOP",
+      "exit_time": "2026-02-10T00:00:00+00:00",
+      "initial_equity": 9301.114573,
+      "net_pnl": -45.76254412,
+      "planned_risk_cash": 46.505573,
+      "side": "SELL",
+      "stop": 2234.015343,
+      "take_profit": 2109.983666,
+      "units": 0.97032969
     }
   ],
-  "trades_today": 2
+  "trades_today": 0
 }
