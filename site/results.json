@@ -10,12 +10,12 @@
     "errors": [],
     "origin": "SYNTHETIC_GENERATED",
     "passed": true,
-    "timestamp_utc": "2026-12-03T09:13:01.434385+00:00"
+    "timestamp_utc": "2026-12-04T08:19:30.277707+00:00"
   },
   "kind": "SIMULATION_SYNTHETIC_NOT_BROKER",
   "ledger_sha256": "8c67cd45fe6afe610d858157f9c25c11fcb2513eab9bb809b5fb62b374ba618b",
   "policy_sha256": "f20af52a163732b6f398f831334e5cfe20083809e6717d2c3bfaef68c2002a12",
-  "processed_bars": 220,
+  "processed_bars": 221,
   "research": {
     "holdout_note": "El test usa datos sintéticos no independientes económicamente de sus regímenes. No extrapolar.",
     "proposed": {
@@ -81,11 +81,11 @@
   },
   "results": {
     "balance": 9255.35,
-    "equity_mark": 9255.35,
+    "equity_mark": 9221.57,
     "losses": 23,
     "max_closed_balance_drawdown_pct": 7.45,
     "net_realized": -744.65,
-    "open_position": false,
+    "open_position": true,
     "profit_factor": 0.296,
     "trades": 29,
     "win_rate_pct": 20.69,
