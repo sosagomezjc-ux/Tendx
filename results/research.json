@@ -11,8 +11,8 @@
       "fast": 7,
       "holdout": {
         "dd_pct": 3.78,
-        "net": -347.9,
-        "trades": 16
+        "net": -301.55,
+        "trades": 15
       },
       "slow": 24,
       "train": {
@@ -24,8 +24,8 @@
       "fast": 5,
       "holdout": {
         "dd_pct": 4.25,
-        "net": -395.2,
-        "trades": 17
+        "net": -348.21,
+        "trades": 16
       },
       "slow": 22,
       "train": {
@@ -37,8 +37,8 @@
       "fast": 10,
       "holdout": {
         "dd_pct": 2.61,
-        "net": -228.88,
-        "trades": 13
+        "net": -180.78,
+        "trades": 12
       },
       "slow": 32,
       "train": {
@@ -50,8 +50,8 @@
       "fast": 8,
       "holdout": {
         "dd_pct": 3.31,
-        "net": -252.93,
-        "trades": 14
+        "net": -328.37,
+        "trades": 13
       },
       "slow": 28,
       "train": {
