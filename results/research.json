@@ -50,7 +50,7 @@
       "fast": 8,
       "holdout": {
         "dd_pct": 3.31,
-        "net": -328.47,
+        "net": -328.5,
         "trades": 13
       },
       "slow": 28,
