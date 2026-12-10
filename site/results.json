@@ -10,12 +10,12 @@
     "errors": [],
     "origin": "SYNTHETIC_GENERATED",
     "passed": true,
-    "timestamp_utc": "2026-12-09T12:57:17.018638+00:00"
+    "timestamp_utc": "2026-12-10T04:19:17.886678+00:00"
   },
   "kind": "SIMULATION_SYNTHETIC_NOT_BROKER",
-  "ledger_sha256": "278920baadf1a62704ed40af76251526a3ffb5def6cd75d056a39b1864f296d2",
+  "ledger_sha256": "fef64ea3da7aa9406a112966740a12484981b5c0e8efa0e7cc449276d20f79e6",
   "policy_sha256": "f20af52a163732b6f398f831334e5cfe20083809e6717d2c3bfaef68c2002a12",
-  "processed_bars": 230,
+  "processed_bars": 231,
   "research": {
     "holdout_note": "El test usa datos sintéticos no independientes económicamente de sus regímenes. No extrapolar.",
     "proposed": {
@@ -28,9 +28,9 @@
       {
         "fast": 7,
         "holdout": {
-          "dd_pct": 4.23,
-          "net": -348.19,
-          "trades": 16
+          "dd_pct": 4.25,
+          "net": -422.98,
+          "trades": 15
         },
         "slow": 24,
         "train": {
@@ -41,8 +41,8 @@
       {
         "fast": 5,
         "holdout": {
-          "dd_pct": 4.25,
-          "net": -348.21,
+          "dd_pct": 4.72,
+          "net": -469.94,
           "trades": 16
         },
         "slow": 22,
@@ -67,8 +67,8 @@
       {
         "fast": 8,
         "holdout": {
-          "dd_pct": 3.31,
-          "net": -328.5,
+          "dd_pct": 3.78,
+          "net": -328.59,
           "trades": 13
         },
         "slow": 28,
@@ -80,15 +80,15 @@
     ]
   },
   "results": {
-    "balance": 9217.35,
-    "equity_mark": 9210.85,
-    "losses": 24,
-    "max_closed_balance_drawdown_pct": 7.83,
-    "net_realized": -782.65,
-    "open_position": true,
-    "profit_factor": 0.286,
-    "trades": 30,
-    "win_rate_pct": 20.0,
+    "balance": 9205.43,
+    "equity_mark": 9205.43,
+    "losses": 25,
+    "max_closed_balance_drawdown_pct": 7.95,
+    "net_realized": -794.57,
+    "open_position": false,
+    "profit_factor": 0.283,
+    "trades": 31,
+    "win_rate_pct": 19.35,
     "wins": 6
   }
 }

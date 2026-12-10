@@ -1,6 +1,6 @@
 {
-  "balance": 9217.34891931,
-  "bars_processed": 230,
+  "balance": 9205.42935933,
+  "bars_processed": 231,
   "config": {
     "commission_bps": 1.0,
     "daily_loss_limit": 0.03,
@@ -384,23 +384,18 @@
       "planned_risk_cash": 12.14424,
       "side": "BUY",
       "type": "OPEN"
+    },
+    {
+      "bar": 230,
+      "pnl": -11.91955998,
+      "reason": "STOP",
+      "type": "CLOSE"
     }
   ],
   "initial_balance": 10000.0,
-  "open_position": {
-    "entry_bar": 223,
-    "entry_fee": 0.06418897,
-    "entry_fill": 2270.301387,
-    "entry_time": "2026-02-11T04:00:00+00:00",
-    "initial_equity": 9217.348919,
-    "planned_risk_cash": 12.144244,
-    "side": "BUY",
-    "stop": 2229.373233,
-    "take_profit": 2339.87925,
-    "units": 0.28273325
-  },
+  "open_position": null,
   "origin": "SYNTHETIC_GENERATED",
-  "run_count": 204,
+  "run_count": 205,
   "schema": "edgeguard.paper.v1",
   "snapshots": [
     {
@@ -1830,6 +1825,13 @@
       "index": 229,
       "price": 2248.54222,
       "time": "2026-02-12T04:00:00+00:00"
+    },
+    {
+      "balance": 9205.4294,
+      "equity": 9205.4294,
+      "index": 230,
+      "price": 2236.11447,
+      "time": "2026-02-12T08:00:00+00:00"
     }
   ],
   "symbol": "XAUUSD-SIM",
@@ -2403,6 +2405,25 @@
       "stop": 2248.774444,
       "take_profit": 2145.316776,
       "units": 0.96087005
+    },
+    {
+      "balance_after": 9205.42935933,
+      "entry_bar": 223,
+      "entry_fee": 0.06418897,
+      "entry_fill": 2270.301387,
+      "entry_time": "2026-02-11T04:00:00+00:00",
+      "exit_bar": 230,
+      "exit_fee": 0.06300973,
+      "exit_fill": 2228.592952,
+      "exit_reason": "STOP",
+      "exit_time": "2026-02-12T08:00:00+00:00",
+      "initial_equity": 9217.348919,
+      "net_pnl": -11.91955998,
+      "planned_risk_cash": 12.144244,
+      "side": "BUY",
+      "stop": 2229.373233,
+      "take_profit": 2339.87925,
+      "units": 0.28273325
     }
   ],
   "trades_today": 0
