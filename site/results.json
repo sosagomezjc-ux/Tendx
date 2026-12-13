@@ -10,12 +10,12 @@
     "errors": [],
     "origin": "SYNTHETIC_GENERATED",
     "passed": true,
-    "timestamp_utc": "2026-12-13T05:17:04.006452+00:00"
+    "timestamp_utc": "2026-12-13T22:57:44.067649+00:00"
   },
   "kind": "SIMULATION_SYNTHETIC_NOT_BROKER",
-  "ledger_sha256": "fef64ea3da7aa9406a112966740a12484981b5c0e8efa0e7cc449276d20f79e6",
+  "ledger_sha256": "53ace7c6685898e8a99e3f1e25c77f6528c3bab49de87177e760882cebfe84b4",
   "policy_sha256": "f20af52a163732b6f398f831334e5cfe20083809e6717d2c3bfaef68c2002a12",
-  "processed_bars": 235,
+  "processed_bars": 236,
   "research": {
     "holdout_note": "El test usa datos sintéticos no independientes económicamente de sus regímenes. No extrapolar.",
     "proposed": {
@@ -29,8 +29,8 @@
         "fast": 7,
         "holdout": {
           "dd_pct": 4.25,
-          "net": -423.07,
-          "trades": 15
+          "net": -346.25,
+          "trades": 16
         },
         "slow": 24,
         "train": {
@@ -42,8 +42,8 @@
         "fast": 5,
         "holdout": {
           "dd_pct": 5.19,
-          "net": -516.9,
-          "trades": 17
+          "net": -470.26,
+          "trades": 16
         },
         "slow": 22,
         "train": {
@@ -54,9 +54,9 @@
       {
         "fast": 10,
         "holdout": {
-          "dd_pct": 3.08,
-          "net": -273.45,
-          "trades": 14
+          "dd_pct": 2.83,
+          "net": -242.03,
+          "trades": 13
         },
         "slow": 32,
         "train": {
@@ -80,15 +80,15 @@
     ]
   },
   "results": {
-    "balance": 9205.43,
-    "equity_mark": 9208.01,
+    "balance": 9211.53,
+    "equity_mark": 9211.53,
     "losses": 25,
     "max_closed_balance_drawdown_pct": 7.95,
-    "net_realized": -794.57,
-    "open_position": true,
-    "profit_factor": 0.283,
-    "trades": 31,
-    "win_rate_pct": 19.35,
-    "wins": 6
+    "net_realized": -788.47,
+    "open_position": false,
+    "profit_factor": 0.288,
+    "trades": 32,
+    "win_rate_pct": 21.88,
+    "wins": 7
   }
 }
