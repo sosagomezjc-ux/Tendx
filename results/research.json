@@ -8,8 +8,8 @@
       "fast": 7,
       "holdout": {
         "dd_pct": 4.25,
-        "net": -288.48,
-        "trades": 16
+        "net": -282.54,
+        "trades": 15
       },
       "slow": 24,
       "train": {
@@ -21,8 +21,8 @@
       "fast": 5,
       "holdout": {
         "dd_pct": 5.19,
-        "net": -437.89,
-        "trades": 18
+        "net": -432.04,
+        "trades": 17
       },
       "slow": 22,
       "train": {
