@@ -1,6 +1,6 @@
 {
   "balance": 9212.69867225,
-  "bars_processed": 252,
+  "bars_processed": 253,
   "config": {
     "commission_bps": 1.0,
     "daily_loss_limit": 0.03,
@@ -15,8 +15,8 @@
     "spread_bps": 3.0,
     "total_loss_limit": 0.08
   },
-  "daily_anchor": 9212.69867225,
-  "daily_index": 41,
+  "daily_anchor": 9218.283232179003,
+  "daily_index": 42,
   "equity_currency": "USD_SIM",
   "events": [
     {
@@ -436,7 +436,7 @@
     "units": 0.20965527
   },
   "origin": "SYNTHETIC_GENERATED",
-  "run_count": 226,
+  "run_count": 227,
   "schema": "edgeguard.paper.v1",
   "snapshots": [
     {
@@ -2020,6 +2020,13 @@
       "index": 251,
       "price": 2273.39305,
       "time": "2026-02-15T20:00:00+00:00"
+    },
+    {
+      "balance": 9212.6987,
+      "equity": 9221.6156,
+      "index": 252,
+      "price": 2289.2946,
+      "time": "2026-02-16T00:00:00+00:00"
     }
   ],
   "symbol": "XAUUSD-SIM",
@@ -2652,5 +2659,5 @@
       "units": 0.16593389
     }
   ],
-  "trades_today": 1
+  "trades_today": 0
 }
