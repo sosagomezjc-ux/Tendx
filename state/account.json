@@ -1,6 +1,6 @@
 {
   "balance": 9208.37061114,
-  "bars_processed": 265,
+  "bars_processed": 266,
   "config": {
     "commission_bps": 1.0,
     "daily_loss_limit": 0.03,
@@ -443,7 +443,7 @@
   "initial_balance": 10000.0,
   "open_position": null,
   "origin": "SYNTHETIC_GENERATED",
-  "run_count": 239,
+  "run_count": 240,
   "schema": "edgeguard.paper.v1",
   "snapshots": [
     {
@@ -2118,6 +2118,13 @@
       "index": 264,
       "price": 2258.46142,
       "time": "2026-02-18T00:00:00+00:00"
+    },
+    {
+      "balance": 9208.3706,
+      "equity": 9208.3706,
+      "index": 265,
+      "price": 2275.26986,
+      "time": "2026-02-18T04:00:00+00:00"
     }
   ],
   "symbol": "XAUUSD-SIM",
