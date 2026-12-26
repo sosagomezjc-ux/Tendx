@@ -10,12 +10,12 @@
     "errors": [],
     "origin": "SYNTHETIC_GENERATED",
     "passed": true,
-    "timestamp_utc": "2026-12-26T07:25:20.999199+00:00"
+    "timestamp_utc": "2026-12-26T18:13:27.719223+00:00"
   },
   "kind": "SIMULATION_SYNTHETIC_NOT_BROKER",
   "ledger_sha256": "623b612f5add0a3e6c3a7eb6327a71c69da1674cca67181cd0e28bd9b37b13ac",
   "policy_sha256": "f20af52a163732b6f398f831334e5cfe20083809e6717d2c3bfaef68c2002a12",
-  "processed_bars": 264,
+  "processed_bars": 265,
   "research": {
     "holdout_note": "El test usa datos sintéticos no independientes económicamente de sus regímenes. No extrapolar.",
     "proposed": null,
@@ -39,7 +39,7 @@
         "fast": 5,
         "holdout": {
           "dd_pct": 5.19,
-          "net": -320.74,
+          "net": -320.73,
           "trades": 18
         },
         "slow": 22,
@@ -51,8 +51,8 @@
       {
         "fast": 10,
         "holdout": {
-          "dd_pct": 3.24,
-          "net": -294.47,
+          "dd_pct": 3.49,
+          "net": -319.8,
           "trades": 12
         },
         "slow": 32,
