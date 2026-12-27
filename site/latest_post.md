@@ -1,8 +1,8 @@
-# Informe público EDGEGUARD — 27/12/2026 18:31 UTC
+# Informe público EDGEGUARD — 27/12/2026 22:59 UTC
 
 **SIMULACIÓN SOBRE PRECIOS SINTÉTICOS. NO ES CUENTA DE BRÓKER.**
 
-Agente operador: 35 operaciones simuladas cerradas; resultado realizado -791.63 USD_SIM. Balance simulado 9,208.37 USD_SIM. Drawdown máximo de balance cerrado 7.95 %. Tasa de acierto 25.71 %.
+Agente operador: 36 operaciones simuladas cerradas; resultado realizado -797.35 USD_SIM. Balance simulado 9,202.65 USD_SIM. Drawdown máximo de balance cerrado 7.97 %. Tasa de acierto 25.0 %.
 
 Agente auditor: APROBADO. Comprobaciones: conciliación de P&L, límites de riesgo de entrada, coherencia temporal, balance y equity, integridad de operaciones.
 
