@@ -682,5 +682,24 @@
     "stop": 2262.062217,
     "take_profit": 2346.564949,
     "units": 0.17570948
+  },
+  {
+    "balance_after": 9200.84763209,
+    "entry_bar": 271,
+    "entry_fee": 0.01484768,
+    "entry_fill": 2248.386909,
+    "entry_time": "2026-02-19T04:00:00+00:00",
+    "exit_bar": 272,
+    "exit_fee": 0.01502515,
+    "exit_fill": 2275.261688,
+    "exit_reason": "STOP",
+    "exit_time": "2026-02-19T08:00:00+00:00",
+    "initial_equity": 9202.652235,
+    "net_pnl": -1.80460315,
+    "planned_risk_cash": 1.856565,
+    "side": "SELL",
+    "stop": 2274.465625,
+    "take_profit": 2204.053092,
+    "units": 0.06603702
   }
 ]
