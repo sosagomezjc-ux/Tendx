@@ -1,15 +1,18 @@
 {
   "holdout_note": "El test usa datos sintéticos no independientes económicamente de sus regímenes. No extrapolar.",
-  "proposed": null,
+  "proposed": {
+    "fast": 10,
+    "slow": 32
+  },
   "reason": "Las variantes se investigan offline. No son evidencia de ventaja futura; no se modifica la estrategia activa.",
-  "status": "SIN_CAMBIO",
+  "status": "SUGERENCIA_SIN_AUTOAPLICACION",
   "trials": [
     {
       "fast": 7,
       "holdout": {
-        "dd_pct": 4.25,
-        "net": -406.81,
-        "trades": 17
+        "dd_pct": 4.53,
+        "net": -453.49,
+        "trades": 18
       },
       "slow": 24,
       "train": {
@@ -21,7 +24,7 @@
       "fast": 5,
       "holdout": {
         "dd_pct": 5.19,
-        "net": -488.95,
+        "net": -488.94,
         "trades": 19
       },
       "slow": 22,
@@ -46,9 +49,9 @@
     {
       "fast": 8,
       "holdout": {
-        "dd_pct": 3.76,
-        "net": -376.13,
-        "trades": 14
+        "dd_pct": 4.23,
+        "net": -422.96,
+        "trades": 15
       },
       "slow": 28,
       "train": {
